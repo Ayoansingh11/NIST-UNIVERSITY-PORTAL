@@ -8,8 +8,8 @@ A Next.js university portal with admissions and inquiry workflows, academic prog
 
 ## 🏛️ Project Information & Credits
 
-* **Designed & Developed by:** **Aradhana Satapathy**
-* **Roll No:** **202321248**
+* **Designed & Developed by:** **AYOAN SINGH**
+* **Roll No:** **202456077**
 
 ---
 
@@ -172,8 +172,3 @@ Any placeholder marked with `[EDITABLE CONTENT]` or `[OFFICIAL INFORMATION REQUI
 
 ---
 
-## 🎓 Website Design & Credit
-
-**Designed & Developed by Aradhana Satapathy**
-**Roll No: 202321248**
-*NIST UNIVERSITY Project*
